@@ -1,0 +1,1 @@
+![alt text](https://github.com/AQUAFARM/AMC/blob/master/Resources/style-guide/soft-business-studio/page0035-720px-Особенности_описания_процессов_для_целей_его_менеджмента_(Виктор_Волонтей,_AnalystDays-2012).pdf.jpg "Image Title")
