@@ -1,0 +1,1 @@
+![alt text](https://github.com/AQUAFARM/AMC/blob/master/Resources/style-guide/sample-mindmap/img7 (1).jpg "Image Title")
