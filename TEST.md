@@ -1,8 +1,8 @@
-<img src="https://github.com/AQUAFARM/AMC/blob/master/Resources/style-guide/material-icon/images.png">
+<img src="https://netflix.github.com/Hystrix/images/hystrix-logo-tagline-850.png">
 
 # Hystrix: Latency and Fault Tolerance for Distributed Systems
 
-[![NetflixOSS Lifecycle](https://github.com/AQUAFARM/AMC/blob/master/Resources/style-guide/material-icon/images%20(1).png)]()
+[![NetflixOSS Lifecycle](https://img.shields.io/osslifecycle/Netflix/PROJECTNAMEHERE.svg)]()
 [![][travis img]][travis]
 [![][maven img]][maven]
 [![][license img]][license]
@@ -11,15 +11,15 @@ Hystrix is a latency and fault tolerance library designed to isolate points of a
 
 ## Full Documentation
 
-See the [Wiki](https://github.com/AQUAFARM/AMC/wiki/) for full documentation, examples, operational details and other information.
+See the [Wiki](https://github.com/Netflix/Hystrix/wiki/) for full documentation, examples, operational details and other information.
 
-See the [Javadoc - Tesl](http://netflix.github.com/Hystrix/javadoc) for the API.
+See the [Javadoc](http://netflix.github.com/Hystrix/javadoc) for the API.
 
 ## Communication
 
-- ~~Google Group:~~ [~~HystrixOSS~~](http://groups.google.com/d/forum/hystrixoss)
-- ~~Twitter:~~ [~~@HystrixOSS~~](http://twitter.com/HystrixOSS)
-- [~~GitHub Issues~~](https://github.com/Netflix/Hystrix/issues)
+- Google Group: [HystrixOSS](http://groups.google.com/d/forum/hystrixoss)
+- Twitter: [@HystrixOSS](http://twitter.com/HystrixOSS)
+- [GitHub Issues](https://github.com/Netflix/Hystrix/issues)
 
 ## What does it do?
 
