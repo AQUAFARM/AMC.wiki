@@ -1,4 +1,4 @@
-<img src="https://github.com/AQUAFARM/AMC/blob/master/Resources/style-guide/material-icon/%D1%84%D0%B1-%D0%B1%D0%B0%D0%BD%D0%BD%D0%B5%D1%80_3.png">
+<img src="https://github.com/AQUAFARM/AMC/blob/master/Resources/style-guide/material-icon/images.png">
 
 # Hystrix: Latency and Fault Tolerance for Distributed Systems
 
