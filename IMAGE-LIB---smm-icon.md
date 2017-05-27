@@ -1,0 +1,1 @@
+![alt text](https://github.com/AQUAFARM/AMC/blob/master/Resources/style-guide/smm-icon/P60724-033006.jpg "Image Title") "Image Title")
