@@ -1,3 +1,10 @@
+![aqua_icon](https://github.com/AQUAFARM/AMC/blob/master/Resources/style-guide/material-icon/!!!!unnamed%20(3).png)
+
+
+
+
+
+
 Welcome to the Media-Cloud wiki!
 
 # Aqua Media Cloud Platform
